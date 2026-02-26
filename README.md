@@ -79,3 +79,24 @@ ps4-payload-dev/sdk: Um SDK completo para quem quer programar direto para o cons
 
 Resumo da Ópera:
 A estrutura está pronta. O que falta é a "porta" (o exploit da 13.04) ser aberta. Assim que isso acontecer, você pode baixar esses repositórios, compilar sua versão do Lakka com os drivers da Ps3itaTeam e terá o console indie definitivo. 
+
+ Todo  0/18 completed (ctrl+t to toggle)
+
+ ✓ Preparar e verificar o ambiente de build no WSL2 (instalar `build-essential`, `git`, etc.).
+ ☐ Clonar o repositório do Kernel: `Ps3itaTeam/ps4-linux`.
+ ☐ Clonar o repositório de payloads: `ps4boot/ps4-linux-payloads`.
+ ☐ Clonar o repositório de referência da UI: `libretro/Lakka-LibreELEC`.
+ ☐ Clonar o repositório de drivers gráficos: `noob404yt/ps4-fedora-drivers`.
+ ☐ Clonar o repositório do cliente itch.io: `itchio/butler`.
+ ☐ Analisar o código do Kernel clonado para identificar os drivers de GPU (AMD) e áudio HDMI.
+ ☐ Gerar script de verificação de dependências para compilação do Kernel.
+ ☐ Desenhar o protótipo da UI (Lakka/PS5 style).
+ ☐ Desenvolver o componente "Card de Jogo" com dados da API do Itch.io.
+ ☐ Implementar a navegação da UI via Gamepad (DS4).
+ ☐ Desenvolver um wrapper (Python/Shell) para o cliente `butler`.
+ ☐ Implementar funções de listar, baixar e executar jogos.
+ ☐ Gerar JSON de jogos instalados para o frontend.
+ ☐ Definir requisitos para templates de exportação de Godot/Unity.
+ ☐ Criar "Starter Kit" de projeto para desenvolvedores.
+ ☐ Definir a arquitetura do "Live USB" persistente.
+ ☐ Criar o script de boot para carregar o sistema via USB.
